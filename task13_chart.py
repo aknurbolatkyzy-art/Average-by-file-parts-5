@@ -1,7 +1,5 @@
 import numpy as np
 import matplotlib.pyplot as plt
-
-
 class ChunkAccumulator:
     def __init__(self):
         self.total = 0.0
